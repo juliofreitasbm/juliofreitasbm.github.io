@@ -130,7 +130,8 @@ window.addEventListener('mouseup', function(event) {
 	mouse.up = true;
 	let explosionAudio = new Audio('audios/fast_explosion.mp3')
 	mouse.clickCount++;
-	if(mouse.clickCount%20 == 0) {
+	if(mouse.clickCount == 20 || mouse.clickCount % 50 == 0) {
+		console.log("gostrogonocoff", mouse.clickCount);
 		let gostrogonocoff = new Audio('audios/gostrogonocoff.mp3')
 		gostrogonocoff.play()
 	}
